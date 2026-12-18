@@ -1117,6 +1117,18 @@ body {
     background-color var(--transition-fast);
 }
 
+.booking-form__input[type="date"] {
+  /* iOS Safari задає полю дати власну мінімальну ширину */
+  -webkit-appearance: none;
+  appearance: none;
+  min-width: 0;
+  text-align: left;
+}
+
+.booking-form__input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+}
+
 .booking-form__input::placeholder {
   color: #64748B;
 }
