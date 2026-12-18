@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Футбольна секція LEGION — Офіційний сайт</title>
+  <meta name="description" content="Сучасна футбольна секція для дітей та підлітків у Києві. Професійні тренери з ліцензіями UEFA, безпечні поля та сучасні методики підготовки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo">LEGION<span class="logo__accent">.</span></a>
+
+      <!-- PURE CSS BURGER TOGGLE -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Переключити меню навігації">
+      
+      <!-- NAVIGATION MENU -->
+      <nav class="nav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#about" class="nav__link">Про секцію</a></li>
+          <li class="nav__item"><a href="#quality" class="nav__link">Стандарти</a></li>
+          <li class="nav__item"><a href="#booking" class="nav__link">Запис</a></li>
+          <li class="nav__item"><a href="#programs" class="nav__link">Програми</a></li>
+          <li class="nav__item"><a href="#atmosphere" class="nav__link">Атмосфера</a></li>
+          <li class="nav__item"><a href="#coaches" class="nav__link">Тренери</a></li>
+          <li class="nav__item"><a href="#prices" class="nav__link">Ціни</a></li>
+          <li class="nav__item"><a href="#contacts" class="nav__link">Контакти</a></li>
+        </ul>
+        <div class="nav__mobile-actions">
+          <a href="tel:+380671234567" class="nav__mobile-phone">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            +38 (067) 123-45-67
+          </a>
+          <a href="#contacts" class="btn btn--primary btn--full">Приєднатися до клубу</a>
+        </div>
+      </nav>
+
+      <!-- FIXED RIGHT GROUP -->
+      <div class="header__actions">
+        <a href="tel:+380671234567" class="header__phone">+38 (067) 123-45-67</a>
+        
+        <a href="tel:+380671234567" class="header__phone-icon" aria-label="Зателефонувати в клуб">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+
+        <a href="#contacts" class="btn btn--primary btn--compact header__cta">Приєднатися</a>
+
+        <label for="nav-toggle" class="burger-btn" aria-hidden="true">
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+          <span class="burger-btn__line"></span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HERO SECTION (КАСКАДНА АНІМАЦІЯ ПОЯВИ @keyframes) -->
+    <section class="hero">
+      <div class="container">
+        <p class="badge hero__animate hero__animate--1">
+          <span aria-hidden="true">🟢</span> ФУТБОЛЬНА СЕКЦІЯ ДЛЯ ДІТЕЙ ТА ПІДЛІТКІВ
+        </p>
+        <h1 class="hero__title hero__animate hero__animate--2">Виховуємо чемпіонів та гартуємо характер у LEGION</h1>
+        <p class="hero__desc hero__animate hero__animate--3">
+          Сучасна методика тренувань, професійні тренери з ліцензіями UEFA та безпечні поля для вашої дитини.
+        </p>
+        <div class="hero__actions hero__animate hero__animate--4">
+          <a href="#contacts" class="btn btn--primary">Розпочати шлях чемпіона</a>
+          <a href="#programs" class="btn btn--outline">Переглянути розклад</a>
+          <a href="#prices" class="btn btn--ghost">Порівняти тарифи</a>
+        </div>
+        <ul class="stats hero__animate hero__animate--5">
+          <li class="stats__item">
+            <strong class="stats__number">500+</strong>
+            <span class="stats__label">Вихованців у клубі</span>
+          </li>
+          <li class="stats__item">
+            <strong class="stats__number">8</strong>
+            <span class="stats__label">Професійних тренерів</span>
+          </li>
+          <li class="stats__item">
+            <strong class="stats__number">100%</strong>
+            <span class="stats__label">Безпечне покриття полів</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BLOCK 2: ABOUT -->
+    <section id="about" class="section section--light">
+      <div class="container">
+        <p class="section__tag">ПЕРЕВАГИ КЛУБУ</p>
+        <h2 class="section__title">Чому батьки та діти обирають LEGION?</h2>
+        <p class="section__desc">Ми будуємо не просто футбольну команду, а сильну спільноту для гармонійного розвитку дитини.</p>
+        
+        <ul class="grid grid--4">
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true">🏆</span>
+              <h3 class="card__title">Професіоналізм</h3>
+              <p class="card__text">Наші тренери мають ліцензії UEFA та знають, як знайти підхід до кожної дитини.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true">🛡️</span>
+              <h3 class="card__title">Безпека та комфорт</h3>
+              <p class="card__text">Тренування проходять на якісних покриттях із професійним інвентарем.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true">🤝</span>
+              <h3 class="card__title">Розвиток софт-скілів</h3>
+              <p class="card__text">Навчаємо дисципліні, роботі в команді, лідерству та взаємоповазі.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <span class="card__icon" aria-hidden="true">⚽</span>
+              <h3 class="card__title">Ігрова практика</h3>
+              <p class="card__text">Участь у міських, всеукраїнських та міжнародних турнірах і чемпіонатах.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- АКЦЕНТНИЙ БЛОК ДЛЯ М'ЯЧА (МАСШТАБУВАННЯ ФОТО ВСЕРЕДИНІ ОБГОРТКИ) -->
+    <section id="quality" class="section section--dark showcase">
+      <div class="container">
+        <div class="grid grid--2 grid--align-center">
+          <div class="showcase__content">
+            <p class="section__tag section__tag--left">ЯКІСТЬ ТА ІНВЕНТАР</p>
+            <h2 class="section__title section__title--white section__title--left">Тільки професійний газон та інвентар</h2>
+            <p class="showcase__lead">
+              Ми не економимо на безпеці дітей. Кожне тренування проходить із м'ячами вищої категорії FIFA Quality та на покритті, яке мінімізує навантаження на суглоби.
+            </p>
+            <ul class="showcase__list">
+              <li>✓ Професійне м'яке покриття із засипкою</li>
+              <li>✓ Сертифіковані м'ячі для кожної вікової групи</li>
+              <li>✓ Щоденна дезінфекція та підготовка інвентарю</li>
+            </ul>
+          </div>
+          
+          <div class="showcase__media">
+            <div class="photo-frame">
+              <img src="img/ballphoto.jpg" alt="Професійний футбольний м'яч на газоні" width="1024" height="614" loading="lazy" class="photo-frame__img">
+              <div class="photo-frame__badge">
+                <span class="photo-frame__dot" aria-hidden="true"></span>
+                FIFA Quality Standard
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СЕКЦІЯ З ФОНОВИМ ЗОБРАЖЕННЯМ (ФОН: img/training.jpg) -->
+    <section id="booking" class="media-banner">
+      <div class="container media-banner__content">
+        <h2 class="media-banner__title">Записуйтесь на зручний час</h2>
+        <p class="media-banner__desc">Працюємо щодня з 9:00 до 21:00, без вихідних. Оберіть перше пробне тренування безкоштовно!</p>
+        <a href="#contacts" class="btn btn--primary btn--lg">Записатися на заняття</a>
+      </div>
+    </section>
+
+    <!-- BLOCK 3: PROGRAMS -->
+    <section id="programs" class="section section--dark">
+      <div class="container">
+        <p class="section__tag">ВІКОВІ ГРУПИ</p>
+        <h2 class="section__title section__title--white">Програми підготовки</h2>
+        <p class="section__desc">Оберіть відповідну вікову категорію для комфортних тренувань</p>
+        
+        <ul class="grid grid--3">
+          <li class="grid__item">
+            <article class="card card--dark">
+              <h3 class="card__title card__title--accent">LEGION Kids (4–7 років)</h3>
+              <p class="card__text">Розвиток координації, спритності та любові до спорту через ігрові вправи.</p>
+              <p class="card__meta"><strong>Графік:</strong> 3 тренування на тиждень по 60 хв</p>
+              <a href="#contacts" class="btn btn--outline btn--full card__action">Забронювати місце в Kids</a>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--dark">
+              <h3 class="card__title card__title--accent">LEGION Junior (8–12 років)</h3>
+              <p class="card__text">Вивчення базової техніки, тактичного мислення та командної взаємодії.</p>
+              <p class="card__meta"><strong>Графік:</strong> 3–4 тренування на тиждень по 75 хв</p>
+              <a href="#contacts" class="btn btn--outline btn--full card__action">Записатися у групу Junior</a>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--dark">
+              <h3 class="card__title card__title--accent">LEGION PRO (13–16 років)</h3>
+              <p class="card__text">Інтенсивна фізична й тактична підготовка до виступів у професійному футболі.</p>
+              <p class="card__meta"><strong>Графік:</strong> 4–5 тренувань на тиждень + матчі</p>
+              <a href="#contacts" class="btn btn--outline btn--full card__action">Приєднатися до PRO</a>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- СЕКЦІЯ З ФОНОВИМ ВІДЕО (img/trainingvideo.mp4) -->
+    <section id="atmosphere" class="media-video">
+      <video class="media-video__bg" autoplay muted loop playsinline poster="img/training.jpg">
+        <source src="img/trainingvideo.mp4" type="video/mp4">
+        Ваш браузер не підтримує програвання HTML5-відео.
+      </video>
+      <div class="media-video__overlay"></div>
+
+      <div class="container media-video__content">
+        <h2 class="media-banner__title">Атмосфера, у яку хочеться повертатись</h2>
+        <p class="media-banner__desc">Подивіться, як проходить звичайний день у нашому залі та на футбольних полях LEGION.</p>
+        <a href="#contacts" class="btn btn--primary btn--lg">Обрати групу</a>
+      </div>
+    </section>
+
+    <!-- BLOCK 4: COACHES -->
+    <section id="coaches" class="section section--light">
+      <div class="container">
+        <p class="section__tag">ТРЕНЕРСЬКИЙ СКЛАД</p>
+        <h2 class="section__title">Наставники, яким довіряють батьки</h2>
+        <p class="section__desc">Кваліфікована команда тренерів із багаторічним досвідом</p>
+        
+        <ul class="grid grid--3">
+          <li class="grid__item">
+            <article class="card card--light">
+              <h3 class="card__title">Олександр Ковальчук</h3>
+              <p class="card__role">Головний тренер</p>
+              <p class="card__text">Ліцензія UEFA A. Досвід роботи з дітьми — 11 років. Колишній гравець вищої ліги.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <h3 class="card__title">Дмитро Сергієнко</h3>
+              <p class="card__role">Тренер з фізпідготовки</p>
+              <p class="card__text">Сертифікований спеціаліст з дитячої реабілітації та спортивної фізіології. Досвід — 7 років.</p>
+            </article>
+          </li>
+          <li class="grid__item">
+            <article class="card card--light">
+              <h3 class="card__title">Максим Ткаченко</h3>
+              <p class="card__role">Тренер воротарів</p>
+              <p class="card__text">Майстер спорту. Спеціалізується на сучасній техніці гри воротарів. Досвід — 9 років.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BLOCK 7: PRICES -->
+    <section id="prices" class="section section--dark">
+      <div class="container">
+        <p class="section__tag">ВАРТІСТЬ НАВЧАННЯ</p>
+        <h2 class="section__title section__title--white">Доступні тарифи та прозорі умови</h2>
+        <p class="section__desc">Оберіть оптимальний пакет для занять вашої дитини — фіксована ціна без прихованих доплат</p>
+        
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3 class="pricing-card__title">Пробне тренування</h3>
+            <p class="pricing-card__price">
+              <span class="pricing-card__amount">0</span>
+              <span class="pricing-card__currency">грн</span>
+            </p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">1 повноцінне заняття у віковій групі (60 хв)</li>
+              <li class="pricing-card__feature">Знайомство з тренером та атмосферою клубу</li>
+              <li class="pricing-card__feature">Первинна оцінка координації та навичок дитини</li>
+              <li class="pricing-card__feature">Рекомендації щодо вибору програми підготовки</li>
+            </ul>
+            <a href="#contacts" class="btn btn--outline btn--full pricing-card__btn">Записатися на пробне</a>
+          </article>
+          
+          <article class="pricing-card pricing-card--featured">
+            <span class="pricing-card__badge">Найпопулярніший</span>
+            <h3 class="pricing-card__title">Абонемент «Базовий»</h3>
+            <p class="pricing-card__price">
+              <span class="pricing-card__amount">1 800</span>
+              <span class="pricing-card__currency">грн / міс</span>
+            </p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">8 групових тренувань на місяць (2 рази на тиждень)</li>
+              <li class="pricing-card__feature">Фірмовий ігровий комплект форми LEGION у подарунок</li>
+              <li class="pricing-card__feature">Участь у внутрішніх спарингах та товариських матчах</li>
+              <li class="pricing-card__feature">Щомісячний звіт прогресу дитини від тренера</li>
+            </ul>
+            <a href="#contacts" class="btn btn--primary btn--full pricing-card__btn">Обрати абонемент «Базовий»</a>
+          </article>
+
+          <article class="pricing-card">
+            <h3 class="pricing-card__title">Абонемент «PRO»</h3>
+            <p class="pricing-card__price">
+              <span class="pricing-card__amount">2 400</span>
+              <span class="pricing-card__currency">грн / міс</span>
+            </p>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">12 інтенсивних тренувань на місяць (3 рази на тиждень)</li>
+              <li class="pricing-card__feature">Повний комплект форми + тренувальна манішка</li>
+              <li class="pricing-card__feature">Виступи на міських та всеукраїнських турнірах</li>
+              <li class="pricing-card__feature">Індивідуальний відеорозбір ігрових дій та техніки</li>
+            </ul>
+            <a href="#contacts" class="btn btn--outline btn--full pricing-card__btn">Обрати абонемент «PRO»</a>
+          </article>
+        </div>
+
+        <!-- АДАПТИВНА СЕМАНТИЧНА ТАБЛИЦЯ ПОРІВНЯННЯ -->
+        <div class="table-responsive">
+          <table class="comparison-table">
+            <caption class="comparison-table__caption">Детальне порівняння абонементів та умов занять</caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр програми</th>
+                <th scope="col">Пробне заняття</th>
+                <th scope="col">Базовий</th>
+                <th scope="col">PRO</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Кількість тренувань</th>
+                <td data-label="Пробне заняття">1 заняття (60 хв)</td>
+                <td data-label="Базовий">8 занять на місяць</td>
+                <td data-label="PRO">12 занять на місяць</td>
+              </tr>
+              <tr>
+                <th scope="row">Діагностика навичок</th>
+                <td data-label="Пробне заняття">Входить у вартість</td>
+                <td data-label="Базовий">Щомісячний звіт</td>
+                <td data-label="PRO">Поглиблений відеорозбір</td>
+              </tr>
+              <tr>
+                <th scope="row">Ігрова форма клубу</th>
+                <td data-label="Пробне заняття">Своя спортивна форма</td>
+                <td data-label="Базовий">Ігровий комплект у подарунок</td>
+                <td data-label="PRO">Повний комплект + манішка</td>
+              </tr>
+              <tr>
+                <th scope="row">Участь у турнірах</th>
+                <td data-label="Пробне заняття">—</td>
+                <td data-label="Базовий">Внутрішні спаринги</td>
+                <td data-label="PRO">Міські та всеукраїнські кубки</td>
+              </tr>
+              <tr>
+                <th scope="row">Вартість</th>
+                <td data-label="Пробне заняття"><strong>0 грн</strong></td>
+                <td data-label="Базовий"><strong>1 800 грн / міс</strong></td>
+                <td data-label="PRO"><strong>2 400 грн / міс</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 8: CONTACTS & INTERACTIVE FAQ -->
+    <section id="contacts" class="section section--light">
+      <div class="container">
+        <p class="section__tag">ЗВ'ЯЗОК ТА ПИТАННЯ</p>
+        <h2 class="section__title">Запишіть дитину на перше тренування</h2>
+        <p class="section__desc">Заповніть анкету нижче — адміністратор зателефонує протягом 15 хвилин для підтвердження часу</p>
+        
+        <div class="grid grid--2">
+          <!-- ФОРМА ЗВОРОТНОГО ЗВ'ЯЗКУ -->
+          <section class="form-box" aria-labelledby="form-heading">
+            <h3 id="form-heading" class="form-box__title">Анкета на безкоштовне пробне тренування</h3>
+            <p class="form-box__subtitle">Усі поля, позначені зірочкою (*), обов’язкові для заповнення.</p>
+
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="booking-form">
+              <fieldset class="booking-form__fieldset">
+                <legend class="booking-form__legend">Контактні дані батьків</legend>
+
+                <div class="booking-form__group">
+                  <label for="parent-name" class="booking-form__label">Ваше ім’я та ім’я дитини *</label>
+                  <input
+                    type="text"
+                    id="parent-name"
+                    name="parent_and_child_name"
+                    class="booking-form__input"
+                    placeholder="Наприклад: Олена, син Артем (9 років)"
+                    required
+                  >
+                </div>
+
+                <div class="booking-form__row">
+                  <div class="booking-form__group">
+                    <label for="parent-phone" class="booking-form__label">Номер телефону *</label>
+                    <input
+                      type="tel"
+                      id="parent-phone"
+                      name="phone"
+                      class="booking-form__input"
+                      placeholder="+38 (067) 123-45-67"
+                      pattern="^\+?[0-9\s\-\(\)]{10,18}$"
+                      required
+                    >
+                  </div>
+
+                  <div class="booking-form__group">
+                    <label for="parent-email" class="booking-form__label">Електронна пошта *</label>
+                    <input
+                      type="email"
+                      id="parent-email"
+                      name="email"
+                      class="booking-form__input"
+                      placeholder="name@example.com"
+                      required
+                    >
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="booking-form__fieldset">
+                <legend class="booking-form__legend">Параметри тренування</legend>
+
+                <div class="booking-form__group">
+                  <span class="booking-form__label" id="age-group-label">Вікова категорія дитини *</span>
+                  <div class="radio-group" role="radiogroup" aria-labelledby="age-group-label">
+                    <label for="age-kids" class="radio-option">
+                      <input type="radio" id="age-kids" name="age_group" value="LEGION Kids (4–7 років)" required>
+                      <span>Kids (4–7 р.)</span>
+                    </label>
+
+                    <label for="age-junior" class="radio-option">
+                      <input type="radio" id="age-junior" name="age_group" value="LEGION Junior (8–12 років)">
+                      <span>Junior (8–12 р.)</span>
+                    </label>
+
+                    <label for="age-pro" class="radio-option">
+                      <input type="radio" id="age-pro" name="age_group" value="LEGION PRO (13–16 років)">
+                      <span>PRO (13–16 р.)</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="booking-form__group">
+                  <label for="training-date" class="booking-form__label">Бажана дата першого заняття *</label>
+                  <input
+                    type="date"
+                    id="training-date"
+                    name="preferred_date"
+                    class="booking-form__input"
+                    required
+                  >
+                </div>
+              </fieldset>
+
+              <div class="honeypot-wrapper" aria-hidden="true">
+                <label for="website-field">Не заповнюйте це поле</label>
+                <input type="text" id="website-field" name="_gotcha" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="booking-form__group">
+                <label for="privacy-consent" class="checkbox-label">
+                  <input type="checkbox" id="privacy-consent" name="privacy_consent" value="agreed" required>
+                  <span>Погоджуюся на обробку персональних даних для зв’язку та запису на тренування *</span>
+                </label>
+                <p class="privacy-note">
+                  Ми використовуємо ваше ім’я, телефон та email виключно для узгодження розкладу тренувань і не передаємо їх третім особам.
+                </p>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full btn--submit">
+                Записатися на пробне тренування
+              </button>
+            </form>
+          </section>
+
+          <!-- ІНТЕРАКТИВНИЙ FAQ ІЗ ПОВОРОТОМ СТРІЛКИ (transform: rotate) -->
+          <aside id="faq" class="faq">
+            <h3 class="faq__title">Часті питання (FAQ)</h3>
+
+            <details class="faq__item" open>
+              <summary class="faq__question">
+                <span>Що потрібно мати на першому тренуванні?</span>
+                <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </summary>
+              <p class="faq__answer">Зручну спортивну форму, кеди або стоноги та пляшку чистої питної води.</p>
+            </details>
+
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span>Чи берете ви дітей без досвіду занять?</span>
+                <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </summary>
+              <p class="faq__answer">Так, у нас є початкові групи для дітей із будь-яким рівнем підготовки.</p>
+            </details>
+
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span>Як проходять тренування в холодну пору року?</span>
+                <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </summary>
+              <p class="faq__answer">Узимку ми тренуємося у теплому критиму манежі з постійною температурою.</p>
+            </details>
+
+            <details class="faq__item">
+              <summary class="faq__question">
+                <span>Чи можна перенести заняття, якщо дитина захворіла?</span>
+                <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </summary>
+              <p class="faq__answer">Так, за наявності довідки або попередження тренера за 4 години ми переносимо заняття на інший зручний день.</p>
+            </details>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <section class="footer__col-about">
+          <a href="#" class="logo footer__logo">LEGION<span class="logo__accent">.</span></a>
+          <p class="footer__about-text">Професійна футбольна секція для дітей та підлітків. Виховуємо сильних особистостей з 2018 року.</p>
+        </section>
+
+        <nav class="footer__col" aria-label="Навігація у підвалі">
+          <h4 class="footer__col-title">Навігація</h4>
+          <ul class="footer__links">
+            <li class="footer__link-item"><a href="#about" class="footer__link">Про секцію</a></li>
+            <li class="footer__link-item"><a href="#programs" class="footer__link">Програми</a></li>
+            <li class="footer__link-item"><a href="#coaches" class="footer__link">Тренери</a></li>
+            <li class="footer__link-item"><a href="#prices" class="footer__link">Тарифи</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer__col">
+          <h4 class="footer__col-title">Контакти та графік</h4>
+          <address class="footer__address">
+            <p class="footer__contact-item">📍 м. Київ, вул. Спортивна, 12</p>
+            <p class="footer__contact-item">📞 <a href="tel:+380671234567" class="footer__inline-link">+38 (067) 123-45-67</a></p>
+            <p class="footer__contact-item">🕒 Щодня з 9:00 до 21:00</p>
+            <p class="footer__contact-item">✉️ <a href="mailto:info@legion-football.ua" class="footer__inline-link">info@legion-football.ua</a></p>
+          </address>
+        </section>
+
+        <section class="footer__col">
+          <h4 class="footer__col-title">Соцмережі</h4>
+          <ul class="footer__links">
+            <li class="footer__link-item"><a href="#" class="footer__link">Instagram</a></li>
+            <li class="footer__link-item"><a href="#" class="footer__link">Telegram</a></li>
+            <li class="footer__link-item"><a href="#" class="footer__link">YouTube</a></li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="footer__bottom">
+        <small class="footer__copyright">© 2026 Футбольна секція LEGION. Усі права захищено.</small>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
